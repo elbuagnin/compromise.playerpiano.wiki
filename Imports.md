@@ -37,5 +37,5 @@ const server = http.createServer(requestListener);
 server.listen(8080);
 ```
 * ```nlp.plugin(playerpiano);``` - registers 'playerpiano' as method of compromise
-* ```const doc = nlp(data);```
-* ```doc.sequence();```
+* ```const doc = nlp(data);``` - creates an instance of the compromise object, doc.
+* ```doc.sequence();``` - runs the sequence on doc, matching, modifying, & tagging
