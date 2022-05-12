@@ -76,3 +76,11 @@ They can also directly manipulate the document or call a single file or suitable
   }
 }
 ```
+## Instruction Structure
+### **order**: the order in which the instruction gets executed
+### **action**: the action to be taken
+### **parseBy**: the method used to parse the document
+### **scope**: how much of the document will be examined
+### **source**: source type of instruction details
+### **payload**: container and name of what is delivering what
+
