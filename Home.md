@@ -1,7 +1,7 @@
 # Compromise.PlayerPiano
 ## Documentation
 
-* Installation|Installation
+* Installation
   * [[Installing & Importing|Imports]]
   * [[Creating the Data File Structure|File Structure]]
 * Data Files
