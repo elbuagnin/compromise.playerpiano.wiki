@@ -77,10 +77,19 @@ They can also directly manipulate the document or call a single file or suitable
 }
 ```
 ## Instruction Structure
-### **order**: the order in which the instruction gets executed
-### **action**: the action to be taken
-### **parseBy**: the method used to parse the document
-### **scope**: how much of the document will be examined
-### **source**: source type of instruction details
-### **payload**: container and name of what is delivering what
+**order**: the order in which the instruction gets executed
+**action**: the action to be taken
+**parseBy**: the method used to parse the document
+**scope**: how much of the document will be examined
+**source**: source type of instruction details
+**payload**: container and name of what is delivering what
 
+## Trait Breakdowns
+### order
+Any integer number. Numbers can be the same, but if so, the order they will execute in will be at the whim of the file server.
+### action
+The Actions that can be taken are:
+* **sub-sequence**: run a subset of instructions
+* **tag**: attempt to match a pattern and then apply a tag or remove a tag
+* **process**: call a custom process script that directly manipulates the document
+* **discern**: match a pattern and then run that match through several rules to determine whether the term is of any particular classification or not.
