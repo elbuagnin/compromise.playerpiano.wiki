@@ -13,4 +13,6 @@ Under your root project directory, create a folder titled ```sequencing-data```.
  --- [+] sub-sequences
  --- [+] tag-by-patterns
  --- [+] world-initialization
+      --- [+] tags
+      --- [+] words
      sequence.json
