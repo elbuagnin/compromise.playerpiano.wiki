@@ -5,7 +5,7 @@
   * [[Installing & Importing|Imports]]
   * [[Creating the Data File Structure|File Structure]]
 * Data Files
-  * [[Sequences]]
+  * [[Sequence]]
   * [[Sub-sequences]]
   * [[Tagging]]
   * [[Discerning]]
