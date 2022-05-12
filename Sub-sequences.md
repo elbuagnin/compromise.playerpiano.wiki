@@ -5,6 +5,15 @@
 Sub-sequences are sets of instructions just like the main Sequence. They exist in order to keep all the instructions as a whole neat, readable, and organized. Typically, a sub-sequence will be a set of related actions with a shared purpose. For instance, a sub-sequence may contain a set of actions that work together to detect and tag all the verbals in a document. This way, in the main sequence, only a single instruction is needed that indicates verbal tagging is occurring at this step.
 
 ## Example
+### Calling Instruction in sequence.json
+```
+"Progressive Verbs & Verbals": {
+    "order": "6",
+    "action": "sub-sequence",
+    "payload": { "file": "progressive-verbals" }
+  },
+```
+### Sub-Sequence: "file": "progressive-verbals"
 ```
 {
   "Tag words ending in 'ing' that are Progressive Verbs & Verbals": {
