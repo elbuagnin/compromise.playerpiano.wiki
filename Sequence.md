@@ -96,5 +96,11 @@ The Actions that can be taken are:
 
 ### parseBy 
 What is the parsing method? 
-* **pattern** match a pattern using compromise match syntaxes
-* **term** use a list of terms and see if any are in the document, then act on those terms
+* **pattern**: match a pattern using compromise match syntaxes
+* **term**: use a list of terms and see if any are in the document, then act on those terms
+
+### scope
+How is the document divided for processing?
+* **document**: process the whole document as one
+* **sentence**: process sentence by sentence 
+* **phrase**: process 
