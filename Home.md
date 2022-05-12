@@ -1,5 +1,5 @@
 # Compromise.PlayerPiano
-### Run a sequence of compromise matching & tagging on a document
+## Documentation
 
 * Installation|Installation
   * [[Installing & Importing|Imports]]
