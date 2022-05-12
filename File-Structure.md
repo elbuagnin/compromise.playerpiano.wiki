@@ -32,3 +32,8 @@ Under your root project directory, create a folder titled ```sequencing-data```.
 * **world-initialization**: Two directories of JSON files for assigning words & tags to the nlp world object.
   * **tags**: JSON files of all additional tags to be placed on the world object.
   * **words**: JSON files of all additional words to be placed on the world object.
+
+## Files & Purpose
+* **sequence.json**: The main sequence of instructions
+* **remove-old-tag-exceptions.list**: A list of terms that are excluded from being untagged when tagged in a conflicting way.
+
