@@ -80,7 +80,7 @@ They can also directly manipulate the document or call a single file or suitable
 * **order**: the order in which the instruction gets executed
 * **action**: the action to be taken
 * **parseBy**: the method used to parse the document
-* **scope**: how much of the document will be examined
+* **scope**: at what level do we break down the document for processing?
 * **source**: source type of instruction details
 * **payload**: container and name of what is delivering what
 
@@ -103,4 +103,13 @@ What is the parsing method?
 How is the document divided for processing?
 * **document**: process the whole document as one
 * **sentence**: process sentence by sentence 
-* **phrase**: process 
+* **phrase**: process the document phrase by phrase using a #PhraseBreak tag
+
+### source
+What is the source of the parsing and pattern data?
+* **directory**: Use all the files in this directory to process the document
+* **file**: Use all the data in this file to process the document
+* **payload**: Use this single data object contained within this instruction
+
+### payload
+This is an container object that contains the details needed to continue with the instruction. Depending on the source specified, it may contain the directory name, file name, or the actual processing data for single action.
