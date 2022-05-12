@@ -93,3 +93,8 @@ The Actions that can be taken are:
 * **tag**: attempt to match a pattern and then apply a tag or remove a tag
 * **process**: call a custom process script that directly manipulates the document
 * **discern**: match a pattern and then run that match through several rules to determine whether the term is of any particular classification or not.
+
+### parseBy 
+What is the parsing method? 
+* **pattern** match a pattern using compromise match syntaxes
+* **term** use a list of terms and see if any are in the document, then act on those terms
