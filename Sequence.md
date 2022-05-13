@@ -1,6 +1,9 @@
 # Sequence
-## sequence.json
-### **Location**: ```project-home/sequencing-data/sequence.json```
+## Files & Directories
+#### Piano Player worker
+```compromise.playerpiano/workers/sequencer.js```
+#### Calling Module File
+```project-home/sequencing-data/sequence.json```
 
 ## Purpose
 The sequence.json file contains the main sequence of instructions for the Player Piano to execute.
@@ -84,7 +87,7 @@ They can also directly manipulate the document or call a single file or suitable
 * **source**: source type of instruction details
 * **payload**: container and name of what is delivering what
 
-## Trait Breakdowns
+## Traits Breakdown
 ### order
 Any integer number. Numbers can be the same, but if so, the order they will execute in will be at the whim of the file server.
 ### action
