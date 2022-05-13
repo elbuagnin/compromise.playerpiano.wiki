@@ -87,7 +87,7 @@ They can also directly manipulate the document or call a single file or suitable
 * **source**: source type of instruction details
 * **payload**: container and name of what is delivering what
 
-## Traits Breakdown
+## Property Breakdown
 ### order
 Any integer number. Numbers can be the same, but if so, the order they will execute in will be at the whim of the file server.
 ### action
