@@ -9,4 +9,8 @@
   * [[Sub-sequences]]
   * [[Tagging]]
   * [[Discerning]]
+    * [[classifier-keys]]
+    * [[classifications-by-terms]]
+    * [[classifier-patterns]]
+    * [[terms-by-classifications]]
   * [[Custom Processing|Processing]]
