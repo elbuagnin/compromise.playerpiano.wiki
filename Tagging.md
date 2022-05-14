@@ -37,7 +37,7 @@ The tagger looks for patterns in the document using Compromise matching syntax a
 ## Instruction Structure
 * **order**: The order to execute the instructions. Numbers may be the same, but the executed order will be up to the whim of the file system.
 * **term**: This term within the matched pattern will be tagged or untagged accordingly.
-* **pattern**: This is the pattern to match withing the document. It uses [Compromise match syntax](https://observablehq.com/@spencermountain/compromise-match-syntax).
+* **pattern**: This is the pattern to match within the document. It uses [Compromise match syntax](https://observablehq.com/@spencermountain/compromise-match-syntax).
 * **tag**: This tag will be applied to the term.
 * **untag**: This tag will be removed from the term.
 * **disambiguate**: [true|false] If true, the tagger will remove any prior tags that are not in the exception list.
