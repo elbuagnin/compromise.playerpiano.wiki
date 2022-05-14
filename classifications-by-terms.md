@@ -3,7 +3,7 @@
 #### Player Piano Worker
 `compromise.playerpiano/workers/discern.js`
 #### Calling Module Directory Path
-`project-home/sequencing-data/classifiers/classifications-by-terms`
+`project-home/sequencing-data/classifiers/classifications-by-terms/`
 
 ## Purpose
 The JSON files holds a list of terms and the different possible classifications that the term can serve in text. The Discern process will use this base information to search for these terms in the text and then run a set of rules to determine which classification the term actually serves in this text based off of context.
