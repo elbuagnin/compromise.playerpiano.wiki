@@ -2,7 +2,7 @@
 ## Files & Directories
 #### Piano Player worker
 ```compromise.playerpiano/workers/sequencer.js```
-#### Calling Module File
+#### Calling Module File Path
 ```project-home/sequencing-data/sequence.json```
 
 ## Purpose
@@ -79,7 +79,7 @@ They can also directly manipulate the document or call a single file or suitable
   }
 }
 ```
-## Instruction Structure
+## Instruction Properties
 * **order**: the order in which the instruction gets executed
 * **action**: the action to be taken
 * **parseBy**: the method used to parse the document
