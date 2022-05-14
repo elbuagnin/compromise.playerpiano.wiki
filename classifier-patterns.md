@@ -11,20 +11,86 @@ The classifier patterns files contain a battery of patterns that are applied to 
 ## Example
 ```
 {
-  "adverb negative": {"classification": "adverb", "type": "negative", "pattern": "%word% #Noun", "scope": "phrase"},
-  "adverb negative": {"classification": "adverb", "type": "negative", "pattern": "%word% #Pronoun", "scope": "phrase"},
-  "adverb negative": {"classification": "adverb", "type": "negative", "pattern": "%word% #Preposition", "scope": "phrase"},
-  "adverb negative": {"classification": "adverb", "type": "negative", "pattern": "%word% #Noun", "scope": "phrase"},
-  "adverb negative": {"classification": "adverb", "type": "negative", "pattern": "#Adjective %word%", "scope": "phrase"},
-  "adverb negative": {"classification": "adverb", "type": "negative", "pattern": "!#Adverb #Conjunction %word%", "scope": "phrase"},
-  "adverb negative": {"classification": "adverb", "type": "negative", "pattern": "%word% #Conjunction #Adverb", "scope": "phrase"},
+  "adverb negative 1": {
+    "classification": "adverb",
+    "type": "negative",
+    "pattern": "%word% #Noun",
+    "scope": "phrase"
+  },
+  "adverb negative 1": {
+    "classification": "adverb",
+    "type": "negative",
+    "pattern": "%word% #Pronoun",
+    "scope": "phrase"
+  },
+  "adverb negative 1": {
+    "classification": "adverb",
+    "type": "negative",
+    "pattern": "%word% #Preposition",
+    "scope": "phrase"
+  },
+  "adverb negative 1": {
+    "classification": "adverb",
+    "type": "negative",
+    "pattern": "%word% #Noun",
+    "scope": "phrase"
+  },
+  "adverb negative 1": {
+    "classification": "adverb",
+    "type": "negative",
+    "pattern": "#Adjective %word%",
+    "scope": "phrase"
+  },
+  "adverb negative 1": {
+    "classification": "adverb",
+    "type": "negative",
+    "pattern": "!#Adverb #Conjunction %word%",
+    "scope": "phrase"
+  },
+  "adverb negative 1": {
+    "classification": "adverb",
+    "type": "negative",
+    "pattern": "%word% #Conjunction #Adverb",
+    "scope": "phrase"
+  },
 
-  "adverb probable": {"classification": "adverb", "type": "probable", "pattern": "%word% #Verb", "scope": "phrase"},
-  "adverb probable": {"classification": "adverb", "type": "probable", "pattern": "%word% #Adjective", "scope": "phrase"},
-  "adverb probable": {"classification": "adverb", "type": "probable", "pattern": "%word% #Adverb", "scope": "phrase"},
-  "adverb probable": {"classification": "adverb", "type": "probable", "pattern": "[#PastTense|#PresentTense|#FuturePerfect|#PerfectTense] %word%", "scope": "phrase"},
+  "adverb probable 1": {
+    "classification": "adverb",
+    "type": "probable",
+    "pattern": "%word% #Verb",
+    "scope": "phrase"
+  },
+  "adverb probable 1": {
+    "classification": "adverb",
+    "type": "probable",
+    "pattern": "%word% #Adjective",
+    "scope": "phrase"
+  },
+  "adverb probable 1": {
+    "classification": "adverb",
+    "type": "probable",
+    "pattern": "%word% #Adverb",
+    "scope": "phrase"
+  },
+  "adverb probable 1": {
+    "classification": "adverb",
+    "type": "probable",
+    "pattern": "[#PastTense|#PresentTense|#FuturePerfect|#PerfectTense] %word%",
+    "scope": "phrase"
+  },
 
-  "adverb positive": {"classification": "adverb", "type": "positive", "pattern": "%word% #Conjunction #Adverb", "scope": "phrase"},
-  "adverb positive": {"classification": "adverb", "type": "positive", "pattern": "#Adverb #Conjunction %word%", "scope": "phrase"}
+  "adverb positive 1": {
+    "classification": "adverb",
+    "type": "positive",
+    "pattern": "%word% #Conjunction #Adverb",
+    "scope": "phrase"
+  },
+  "adverb positive 1": {
+    "classification": "adverb",
+    "type": "positive",
+    "pattern": "#Adverb #Conjunction %word%",
+    "scope": "phrase"
+  }
 }
+
 ```
