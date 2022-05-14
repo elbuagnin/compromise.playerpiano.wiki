@@ -34,7 +34,7 @@ The tagger looks for patterns in the document using Compromise matching syntax a
   }
 }
 ```
-## Instruction Structure
+## Instruction Properties
 * **order**: The order to execute the instructions. Numbers may be the same, but the executed order will be up to the whim of the file system.
 * **term**: This term within the matched pattern will be tagged or untagged accordingly.
 * **pattern**: This is the pattern to match within the document. It uses [Compromise match syntax](https://observablehq.com/@spencermountain/compromise-match-syntax).
